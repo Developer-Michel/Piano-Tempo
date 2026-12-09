@@ -1,0 +1,31 @@
+{
+  "title": "Lesson cancellation",
+  "subtitle": "Who is filling out this form?",
+  "parent": "Parent",
+  "parentDescription": "Cancel lessons for one or more students.",
+  "student": "Student",
+  "studentDescription": "Cancel your own lessons.",
+  "back": "Choose a different option",
+  "parentName": "Parent name",
+  "effectiveDate": "Cancellation effective date",
+  "studentNumber": "Student {number}",
+  "studentName": "Student name",
+  "lessonDay": "Lesson day",
+  "lessonTime": "Lesson time",
+  "chooseDay": "Select a day",
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "addStudent": "Add another student",
+  "removeStudent": "Remove student {number}",
+  "submit": "Send cancellation request",
+  "sending": "Sending...",
+  "success": "Your cancellation request has been sent to the studio.",
+  "error": "Your request could not be sent. Please try again."
+}

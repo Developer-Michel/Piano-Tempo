@@ -1,0 +1,31 @@
+{
+  "title": "Annulation de cours",
+  "subtitle": "Qui remplit ce formulaire?",
+  "parent": "Parent",
+  "parentDescription": "Annuler les cours d'un ou de plusieurs élèves.",
+  "student": "Élève",
+  "studentDescription": "Annuler vos propres cours.",
+  "back": "Choisir une autre option",
+  "parentName": "Nom du parent",
+  "effectiveDate": "Date de prise d'effet de l'annulation",
+  "studentNumber": "Élève {number}",
+  "studentName": "Nom de l'élève",
+  "lessonDay": "Jour du cours",
+  "lessonTime": "Heure du cours",
+  "chooseDay": "Choisir un jour",
+  "days": {
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche"
+  },
+  "addStudent": "Ajouter un autre élève",
+  "removeStudent": "Retirer l'élève {number}",
+  "submit": "Envoyer la demande d'annulation",
+  "sending": "Envoi en cours...",
+  "success": "Votre demande d'annulation a été envoyée au studio.",
+  "error": "Votre demande n'a pas pu être envoyée. Veuillez réessayer."
+}

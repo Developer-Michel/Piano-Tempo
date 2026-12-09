@@ -21,13 +21,14 @@ export function Footer() {
   ];
 
   const additionalLinks: ReadonlyArray<{
-    key: "policy" | "information" | "gallery" | "resources";
-    href: "/policy" | "/faq" | "/gallery" | "/resources";
+    key: "policy" | "information" | "gallery" | "resources" | "cancellation";
+    href: "/policy" | "/faq" | "/gallery" | "/resources" | "/cancellation";
   }> = [
     { key: "policy", href: "/policy" },
     { key: "information", href: "/faq" },
     { key: "gallery", href: "/gallery" },
     { key: "resources", href: "/resources" },
+    { key: "cancellation", href: "/cancellation" },
   ];
 
   const programLinks = [

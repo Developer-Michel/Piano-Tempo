@@ -27,6 +27,10 @@ export default getRequestConfig(async ({ requestLocale }) => {
       methodology: await loadMessages(locale, "methodology"),
       registration: await loadMessages(locale, "registration"),
       leads: await loadMessages(locale, "leads"),
+      cancellation: await loadMessages(
+        locale,
+        "components/cancellation/cancellation-form",
+      ),
     },
   };
 });

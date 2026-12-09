@@ -3,6 +3,7 @@ import { locales } from "./request";
 export type AppHref =
   | "/"
   | "/leads"
+  | "/cancellation"
   | "/gallery"
   | "/lessons/piano/groups/[city]"
   | "/lessons/piano/private/[city]"
@@ -21,6 +22,10 @@ export const routing = defineRouting({
     "/leads": {
       fr: "/demande-de-cours",
       en: "/lesson-inquiry",
+    },
+    "/cancellation": {
+      fr: "/annulation",
+      en: "/cancellation",
     },
     "/gallery": {
       fr: "/galerie",

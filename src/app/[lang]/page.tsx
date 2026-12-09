@@ -17,11 +17,11 @@ export async function generateMetadata({
   const isFrench = lang === "fr";
   return {
     title: isFrench
-      ? "Cours de piano à Gatineau et Ottawa | Piano a Tempo "
-      : "Piano Lessons in Gatineau and Ottawa | Piano a Tempo",
+      ? "Cours de piano à Gatineau | Piano a Tempo "
+      : "Piano Lessons in Gatineau | Piano a Tempo",
     description: isFrench
-      ? "Cours de piano pour enfants et adultes à Gatineau et Ottawa. Cours privés et en groupe en anglais et en français. Apprenez le piano à votre rythme."
-      : "Piano lessons for children and adults in Gatineau and Ottawa. Private and group classes in English and French. Learn piano at your tempo.",
+      ? "Cours de piano pour enfants et adultes à Gatineau. Cours privés et en groupe en anglais et en français. Apprenez le piano à votre rythme."
+      : "Piano lessons for children and adults in Gatineau. Private and group classes in English and French. Learn piano at your tempo.",
     keywords: isFrench
       ? [
           "cours de piano Gatineau",
