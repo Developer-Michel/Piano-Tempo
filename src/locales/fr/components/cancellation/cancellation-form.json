@@ -1,5 +1,5 @@
 {
-  "title": "Annulation de cours",
+  "title": "Formulaire de retrait",
   "subtitle": "Qui remplit ce formulaire?",
   "parent": "Parent",
   "parentDescription": "Annuler les cours d'un ou de plusieurs élèves.",
@@ -7,7 +7,7 @@
   "studentDescription": "Annuler vos propres cours.",
   "back": "Choisir une autre option",
   "parentName": "Nom du parent",
-  "effectiveDate": "Date de prise d'effet de l'annulation",
+  "effectiveDate": "Date de prise d'effet du retrait",
   "studentNumber": "Élève {number}",
   "studentName": "Nom de l'élève",
   "lessonDay": "Jour du cours",

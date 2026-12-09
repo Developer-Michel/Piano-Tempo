@@ -1,5 +1,5 @@
 {
-  "title": "Lesson cancellation",
+  "title": "Withdrawal form",
   "subtitle": "Who is filling out this form?",
   "parent": "Parent",
   "parentDescription": "Cancel lessons for one or more students.",
@@ -7,7 +7,7 @@
   "studentDescription": "Cancel your own lessons.",
   "back": "Choose a different option",
   "parentName": "Parent name",
-  "effectiveDate": "Cancellation effective date",
+  "effectiveDate": "Withdrawal effective date",
   "studentNumber": "Student {number}",
   "studentName": "Student name",
   "lessonDay": "Lesson day",

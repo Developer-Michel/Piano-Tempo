@@ -1,11 +1,11 @@
 {
   "title": "Lesson Inquiry Form",
-  "subtitle": "Tell us about the student(s) and their availabilities",
+  "subtitle": "Tell us about the student or students and their availability",
   "form": {
     "contact": "Contact Information",
     "email": "Email Address",
     "phone": "Phone Number",
-    "parentName": "Parent Name (only is a student is a minor)",
+    "parentName": "Parent Name (only required if a student is a minor)",
     "language": "Preferred Course Language",
     "languagePlaceholder": "Select a language",
     "languageOptions": {
@@ -38,7 +38,7 @@
   "availability": {
     "title": "Weekly Availability",
     "subtitle": "Set available days and time ranges",
-    "note": "P.S. Waitlists are often high. To improve your chances of getting a spot in upcoming sessions, please provide as much availability as possible.",
+    "note": "The waitlist is often long. To improve your chances of getting a spot in an upcoming session, please provide as much availability as possible.",
     "available": "Available",
     "unavailable": "Unavailable",
     "from": "From",

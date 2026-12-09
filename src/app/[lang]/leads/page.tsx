@@ -16,8 +16,8 @@ export async function generateMetadata({
       ? "Demande de cours de piano | Piano a Tempo"
       : "Piano Lesson Inquiry | Piano a Tempo",
     description: isFrench
-      ? "Faites une demande de cours de piano pour un ou plusieurs enfants et partagez vos disponibilites hebdomadaires."
-      : "Submit your piano lesson inquiry for one or multiple students and share your weekly availability.",
+      ? "Faites une demande de cours de piano pour un ou plusieurs élèves et indiquez vos disponibilités hebdomadaires."
+      : "Submit your piano lesson inquiry for one or more students and share their weekly availability.",
     alternates: {
       canonical: `https://pianoatempo.ca/${lang}/${path}`,
       languages: {
@@ -31,7 +31,7 @@ export async function generateMetadata({
         ? "Piano a Tempo | Demande de cours"
         : "Piano a Tempo | Lesson Inquiry",
       description: isFrench
-        ? "Formulaire de demande de cours de piano pour parents et eleves."
+        ? "Formulaire de demande de cours de piano pour les parents et les élèves."
         : "Piano lesson inquiry form for parents and students.",
       url: `https://pianoatempo.ca/${lang}/${path}`,
       alternateLocale: lang === "fr" ? ["en_CA"] : ["fr_CA"],

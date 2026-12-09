@@ -24,8 +24,8 @@ export const routing = defineRouting({
       en: "/lesson-inquiry",
     },
     "/cancellation": {
-      fr: "/annulation",
-      en: "/cancellation",
+      fr: "/retrait",
+      en: "/withdrawal",
     },
     "/gallery": {
       fr: "/galerie",

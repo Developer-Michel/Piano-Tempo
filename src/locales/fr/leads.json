@@ -1,11 +1,11 @@
 {
   "title": "Formulaire de demande",
-  "subtitle": "Parlez-nous de l'élève(s) et de ses disponibilités",
+  "subtitle": "Parlez-nous de l'élève ou des élèves et de leurs disponibilités",
   "form": {
     "contact": "Informations de contact",
     "email": "Adresse courriel",
     "phone": "Numéro de téléphone",
-    "parentName": "Nom du parent (si le un élève est mineur)",
+    "parentName": "Nom du parent (si un élève est mineur)",
     "language": "Langue du cours préférée",
     "languagePlaceholder": "Choisir une langue",
     "languageOptions": {
@@ -38,7 +38,7 @@
   "availability": {
     "title": "Disponibilités hebdomadaires",
     "subtitle": "Choisissez les jours disponibles et les plages horaires",
-    "note": "P.-S. La liste d'attente est tout de même élevée. Pour augmenter vos chances d'être accepté à la prochaine session, veuillez indiquer le plus de disponibilités possible.",
+    "note": "Les listes d'attente sont souvent longues. Pour augmenter vos chances d'obtenir une place lors des prochaines sessions, veuillez indiquer le plus grand nombre possible de disponibilités.",
     "available": "Disponible",
     "unavailable": "Indisponible",
     "from": "De",
