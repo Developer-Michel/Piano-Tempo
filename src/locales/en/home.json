@@ -57,6 +57,29 @@
   "programs": {
     "title": "Our Programs",
     "subtitle": "Tailored Instruction for Every Age and Level",
+    "selector": {
+      "formatLabel": "Choose a lesson format",
+      "formats": {
+        "private": "Private Lessons",
+        "group": "Group Lessons"
+      },
+      "options": {
+        "private": {
+          "children": "Children",
+          "teens": "Teens",
+          "adults": "Adults",
+          "seniors": "Seniors"
+        },
+        "group": {
+          "ages5to7": "Ages 5–7",
+          "ages7to10": "Ages 7–10",
+          "ages10to13": "Ages 10–13",
+          "ages13to17": "Ages 13–17",
+          "adults": "Adults",
+          "seniors": "Seniors"
+        }
+      }
+    },
     "privateFeeNote": "A $10 registration fee applies. \nA monthly studio fee of $12 applies for adults and children under 6, and $16 per month for students ages 7+.",
     "groupFeeNote": "A one-time $10 registration fee applies. No monthly fees after that. All group classes are 60 minutes, except the ages 5-7 class, which is 45 minutes because parents are included to support their child.",
     "learnMore": "Learn More",

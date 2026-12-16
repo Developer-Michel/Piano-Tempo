@@ -140,6 +140,28 @@
 body {
   overflow: visible; /* never becomes the scroll container */
 }
+
+@keyframes piano-keyboard-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.piano-keyboard-reveal {
+  animation: piano-keyboard-reveal 420ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .piano-keyboard-reveal {
+    animation: none;
+  }
+}
+
 .belowFold {
   content-visibility: auto;
   contain-intrinsic-size: 1200px;
